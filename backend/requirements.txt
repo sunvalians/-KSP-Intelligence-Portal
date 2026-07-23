@@ -1,0 +1,9 @@
+# Combined requirements for all backend functions
+fastapi==0.110.0
+uvicorn==0.28.0
+pyjwt==2.8.0
+bcrypt==4.1.2
+pydantic==2.6.4
+python-dotenv==1.0.1
+cryptography==42.0.5
+google-genai
